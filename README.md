@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tabata Timer ⏱️
 
-## Getting Started
+Una aplicación web sencilla para entrenamientos Tabata con intervalos de alta intensidad.
 
-First, run the development server:
+## 🚀 Características
+
+- ⏱️ Timer configurable para entrenamientos Tabata
+- 🎨 Interfaz intuitiva con indicadores visuales
+- 💾 Configuración guardada automáticamente en localStorage
+- 🔔 Sonidos de notificación para cambios de fase
+- 📱 Diseño responsive (móvil y escritorio)
+- 🌙 Soporte para modo oscuro
+
+## 🛠️ Stack Tecnológico
+
+- **Next.js 16** (App Router)
+- **TypeScript**
+- **Tailwind CSS**
+- **React Hooks**
+
+## 🏃 Desarrollo Local
 
 ```bash
+# Instalar dependencias
+npm install
+
+# Ejecutar en modo desarrollo
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Construir para producción
+npm run build
+
+# Iniciar servidor de producción
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Deploy en Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+La forma más fácil de desplegar esta aplicación es usar [Vercel](https://vercel.com):
 
-## Learn More
+1. Haz push de tu código a GitHub
+2. Importa tu repositorio en Vercel
+3. ¡Listo! Vercel detectará automáticamente Next.js y lo desplegará
 
-To learn more about Next.js, take a look at the following resources:
+## ⚙️ Configuración del Timer
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Tiempo de preparación**: Cuenta regresiva inicial antes de empezar
+- **Tiempo de trabajo**: Duración de cada intervalo de trabajo
+- **Tiempo de descanso**: Duración de cada intervalo de descanso
+- **Número de rondas**: Cuántas veces repetir trabajo + descanso
+- **Número de ciclos**: Cuántas veces repetir todas las rondas
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📝 Licencia
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
